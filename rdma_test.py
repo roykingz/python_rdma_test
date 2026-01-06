@@ -1,4 +1,4 @@
-#!/usr/bin/python3.8
+#!/root/.pyenv/shims/python
 import sys
 
 sys.path.append('..')
@@ -9,7 +9,14 @@ from utils.param_parser import parser
 from pyverbs.addr import AH, AHAttr, GlobalRoute
 from pyverbs.cq import CQ
 from pyverbs.device import Context
-from pyverbs.enums import *
+from pyverbs.libibverbs_enums import ibv_qp_type, ibv_wr_opcode, ibv_access_flags
+
+IBV_QPT_UD = ibv_qp_type.IBV_QPT_UD
+IBV_WR_SEND = ibv_wr_opcode.IBV_WR_SEND
+IBV_ACCESS_REMOTE_WRITE = ibv_access_flags.IBV_ACCESS_REMOTE_WRITE
+IBV_ACCESS_REMOTE_READ = ibv_access_flags.IBV_ACCESS_REMOTE_READ
+IBV_ACCESS_LOCAL_WRITE = ibv_access_flags.IBV_ACCESS_LOCAL_WRITE
+
 from pyverbs.mr import MR
 from pyverbs.pd import PD
 from pyverbs.qp import QP, QPCap, QPInitAttr, QPAttr

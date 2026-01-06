@@ -5,9 +5,11 @@ import time
 from builtins import str, int
 from pyverbs.addr import GID
 
-from pyverbs.cm_enums import *
+from pyverbs.librdmacm_enums import rdma_port_space, RAI_PASSIVE
 from pyverbs.cmid import CMID, AddrInfo
 from pyverbs.qp import QPInitAttr, QPCap
+
+RDMA_PS_TCP = rdma_port_space.RDMA_PS_TCP
 
 RESERVED_LEN = 20  # We should reserve some space for receiving because the length of exchanged strings may be not equal
 HANDSHAKE_WORDS = "Aloha!"

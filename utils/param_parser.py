@@ -1,7 +1,13 @@
 import argparse
 import logging
 
-from pyverbs.enums import IBV_QPT_UD, IBV_QPT_RC, IBV_WR_SEND, IBV_WR_RDMA_WRITE, IBV_WR_RDMA_READ
+from pyverbs.libibverbs_enums import ibv_qp_type, ibv_wr_opcode
+
+IBV_QPT_UD = ibv_qp_type.IBV_QPT_UD
+IBV_QPT_RC = ibv_qp_type.IBV_QPT_RC
+IBV_WR_SEND = ibv_wr_opcode.IBV_WR_SEND
+IBV_WR_RDMA_WRITE = ibv_wr_opcode.IBV_WR_RDMA_WRITE
+IBV_WR_RDMA_READ = ibv_wr_opcode.IBV_WR_RDMA_READ
 
 
 class DictAction(argparse.Action):
